@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Randy Pee — King of Classy Events</title>
+  <meta name="description" content="Randy Pee — Nigeria's Award-Winning Master of Ceremonies. Book the King of Classy Events for your wedding, corporate or gala." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/TextPlugin.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- BACK TO TOP -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">
+      <span class="logo-rp">RP</span>
+      <span class="logo-full">Randy Pee</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#services" class="nav-link">Services</a></li>
+      <li><a href="#portfolio" class="nav-link">Events</a></li>
+      <li><a href="#reviews" class="nav-link">Reviews</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+      <li><a href="#booking" class="nav-cta-link">Book Now</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#services" class="mobile-link">Services</a></li>
+      <li><a href="#portfolio" class="mobile-link">Events</a></li>
+      <li><a href="#reviews" class="mobile-link">Reviews</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+      <li><a href="#booking" class="mobile-link mobile-book">Book Now</a></li>
+    </ul>
+    <div class="mobile-social">
+      <a href="https://www.instagram.com/randypeenaija" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://x.com/randypeenaija" target="_blank" rel="noopener">X (Twitter)</a>
+      <a href="https://www.facebook.com/RandyPeeNaija" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <img src="https://scontent.fabb1-3.fna.fbcdn.net/v/t51.75761-15/488596880_18498083005051646_5381510254621059738_n.jpg?stp=dst-jpegr_tt6&_nc_cat=110&ccb=1-7&_nc_sid=13d280&_nc_eui2=AeGAUnlwFfl4P2YOvBKQByI-KaGMFCYFI2gpoYwUJgUjaKtVpJH07Lox2W1_huyHsJ9Im90yjwO7tflFOJtHFtFF&_nc_ohc=qf8fBnbUlCgQ7kNvwFFvCmh&_nc_oc=AdnB4NVmumzSka2iJlPfIfbc4-eCqACG5RI7Jwi-A35HdxXLU-vvusMwYomOLjkWHYk&_nc_zt=23&se=-1&_nc_ht=scontent.fabb1-3.fna&_nc_gid=EMMahGCAqr5UkiE-5FzEWg&_nc_ss=8&oh=00_AfyExsIobQzgakxJef7evauvQaIyxStLdS7KJOzHIGOOjA&oe=69BD9864" alt="Elegant wedding event" class="hero-img" />
+    <div class="hero-overlay"></div>
+    <div class="hero-grain"></div>
+  </div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Nigeria's Premier Master of Ceremonies</p>
+    <h1 class="hero-headline">
+      <span class="h1-line">The King of</span>
+      <span class="h1-line italic">Classy Events</span>
+    </h1>
+    <p class="hero-sub">Randy Pee delivers an unmatched blend of sophistication, energy, and entertainment — transforming every event into an unforgettable experience.</p>
+    <div class="hero-actions">
+      <a href="#booking" class="btn-gold">Book Randy Pee</a>
+      <a href="#about" class="btn-outline-white">Discover More</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num" data-count="500">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">Events Hosted</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num" data-count="10">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">Years Experience</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num" data-count="3">0</span><span class="stat-plus"></span>
+        <span class="stat-label">Countries</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- TICKER — after hero -->
+<div class="ticker-wrap">
+  <div class="ticker-track">
+    <span>KING OF CLASSY EVENTS</span><span class="tdot">&#9670;</span>
+    <span>AWARD-WINNING MC</span><span class="tdot">&#9670;</span>
+    <span>PORT HARCOURT</span><span class="tdot">&#9670;</span>
+    <span>NIGERIA &amp; INTERNATIONAL</span><span class="tdot">&#9670;</span>
+    <span>WEDDINGS &amp; CORPORATE</span><span class="tdot">&#9670;</span>
+    <span>BLACK + GLITZ</span><span class="tdot">&#9670;</span>
+    <span>TEXA 2026</span><span class="tdot">&#9670;</span>
+    <span>KING OF CLASSY EVENTS</span><span class="tdot">&#9670;</span>
+    <span>AWARD-WINNING MC</span><span class="tdot">&#9670;</span>
+    <span>PORT HARCOURT</span><span class="tdot">&#9670;</span>
+    <span>NIGERIA &amp; INTERNATIONAL</span><span class="tdot">&#9670;</span>
+    <span>WEDDINGS &amp; CORPORATE</span><span class="tdot">&#9670;</span>
+    <span>BLACK + GLITZ</span><span class="tdot">&#9670;</span>
+    <span>TEXA 2026</span><span class="tdot">&#9670;</span>
+  </div>
+</div>
+
+<!-- MARQUEE STRIP -->
+<div class="strip-marquee">
+  <div class="strip-track">
+    <span>WEDDINGS</span><span class="sep">—</span>
+    <span>CORPORATE EVENTS</span><span class="sep">—</span>
+    <span>AWARD NIGHTS</span><span class="sep">—</span>
+    <span>GALA NIGHTS</span><span class="sep">—</span>
+    <span>BIRTHDAYS</span><span class="sep">—</span>
+    <span>BRAND LAUNCHES</span><span class="sep">—</span>
+    <span>DESTINATION WEDDINGS</span><span class="sep">—</span>
+    <span>AFTER-PARTIES</span><span class="sep">—</span>
+    <span>WEDDINGS</span><span class="sep">—</span>
+    <span>CORPORATE EVENTS</span><span class="sep">—</span>
+    <span>AWARD NIGHTS</span><span class="sep">—</span>
+    <span>GALA NIGHTS</span><span class="sep">—</span>
+    <span>BIRTHDAYS</span><span class="sep">—</span>
+    <span>BRAND LAUNCHES</span><span class="sep">—</span>
+    <span>DESTINATION WEDDINGS</span><span class="sep">—</span>
+    <span>AFTER-PARTIES</span><span class="sep">—</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-media">
+        <div class="about-img-wrap">
+          <img src="https://scontent.fabb1-1.fna.fbcdn.net/v/t51.75761-15/471986369_18479300800051646_117817682340625251_n.jpg?stp=dst-jpegr_tt6&_nc_cat=101&ccb=1-7&_nc_sid=13d280&_nc_eui2=AeHo-TeDbZhZMfUebP9ZcsG8nvGWN2mu7WCe8ZY3aa7tYNCbXlsTv1LlDoUNdveRLbhhjaE2YeRMARWAI4nMUzyc&_nc_ohc=2yEvA43V-zUQ7kNvwHh31_v&_nc_oc=AdlxOhMErO4Si5gM7KAjAZUWR2bJXI2P5og-XP1HSMWFkITM5wJ9wXFEotOz21J233A&_nc_zt=23&se=-1&_nc_ht=scontent.fabb1-1.fna&_nc_gid=Lq9-W6mlAyWkqAF0Munmew&_nc_ss=8&oh=00_AfwaaIFtfVfEQM8PHMUjIymW5g-VSO725uU-I_HvnCVPRQ&oe=69BD96CC" alt="Randy Pee — King of Classy Events" class="about-img" />
+          <div class="about-badge">
+            <svg viewBox="0 0 120 80" fill="none"><path d="M10 70 L10 40 L35 15 L60 45 L85 15 L110 40 L110 70 Z" stroke="#C9A96E" stroke-width="1.5" fill="none"/><circle cx="10" cy="40" r="3" fill="#C9A96E"/><circle cx="60" cy="45" r="3" fill="#C9A96E"/><circle cx="110" cy="40" r="3" fill="#C9A96E"/><circle cx="35" cy="15" r="2.5" fill="#C9A96E"/><circle cx="85" cy="15" r="2.5" fill="#C9A96E"/></svg>
+            <span>Award Winning MC</span>
+          </div>
+        </div>
+        <div class="about-float-card">
+          <p class="float-num">500+</p>
+          <p class="float-label">Events Hosted Across Africa &amp; UK</p>
+        </div>
+      </div>
+      <div class="about-content">
+        <p class="section-label">About Randy Pee</p>
+        <h2 class="section-title">Where Class Meets <em>Entertainment</em></h2>
+        <p class="about-text">Randy Pee is Nigeria's premier award-winning Master of Ceremonies, celebrated as the <strong>"King of Classy Events."</strong> Based in Port Harcourt, he has elevated the standard of event hosting across Nigeria and beyond — bringing a rare fusion of sophistication, wit, and high energy that keeps every room engaged from start to finish.</p>
+        <p class="about-text">From intimate white weddings in Lagos to high-profile corporate award nights in Abuja and destination celebrations in the United Kingdom, Randy Pee's presence transforms occasions into masterpieces. He is an active participant at <strong>Event Xperience Africa (TEXA)</strong> — West Africa's largest gathering of event professionals.</p>
+        <div class="about-pillars">
+          <div class="pillar">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <div>
+              <strong>Award-Winning</strong>
+              <span>Recognized for excellence in event hosting within Nigeria's wedding industry.</span>
+            </div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <div>
+              <strong>International Reach</strong>
+              <span>Available for destination weddings — Nigeria, UK and beyond.</span>
+            </div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <strong>Guest-Centered</strong>
+              <span>Interactive games, crowd engagement — no guest left behind.</span>
+            </div>
+          </div>
+        </div>
+        <a href="#booking" class="btn-gold">Book a Consultation</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services section" id="services">
+  <div class="container">
+    <div class="section-header centered">
+      <p class="section-label">What He Does</p>
+      <h2 class="section-title">Services &amp; <em>Expertise</em></h2>
+      <p class="section-desc">From intimate gatherings to grand spectacles — Randy Pee commands every stage with precision and class.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-img-wrap">
+          <img src="https://scontent.fabb1-3.fna.fbcdn.net/v/t39.30808-6/481982392_28694998906813974_8673583569832528629_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=06a7ca&_nc_eui2=AeGlPzvB_wB6zZOJhE84yl5m25j_6ovNiuzbmP_qi82K7GG8kHl8KNq1yLoqoXqRkEdNUuwUUV2HRNOEEMXPhPdK&_nc_ohc=sMCxE16tdJcQ7kNvwHrVSsS&_nc_oc=AdlliFRmPB2mcYP6qsc2F7TZHZyIyI3FlcUZt_vDcFu2sOjTi5XPaDuNac3mKKPPZwI&_nc_zt=23&_nc_ht=scontent.fabb1-3.fna&_nc_gid=ylX5E3STX0ZdycDX5Uu5Lw&_nc_ss=8&oh=00_Afzjg-iMQt4ijSnzDPOMA-3MnBaU0Hlw_IRnDYCj-Y-0hg&oe=69BDA945" alt="Wedding MC" />
+          <div class="service-overlay"></div>
+        </div>
+        <div class="service-body">
+          <span class="service-num">01</span>
+          <h3>Traditional &amp; White Weddings</h3>
+          <p>The cornerstone of Randy Pee's brand. He hosts both traditional and white weddings with interactive wedding games, seamless coordination and a warm elegance that keeps families united and guests on their feet.</p>
+          <a href="#booking" class="service-cta">Book for Wedding</a>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-img-wrap">
+          <img src="https://scontent.fabb1-1.fna.fbcdn.net/v/t39.30808-6/481962272_28683469387966926_8537803870529695574_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=06a7ca&_nc_eui2=AeF9adLDhrPIke9wQLNTXngGVrg5iSGQ1g1WuDmJIZDWDXaBsvwopxsH3jnnj-ZGo87XZCl0k-8F90TvkAjo6wx8&_nc_ohc=qKX7eo9mtIwQ7kNvwFYRJMp&_nc_oc=Admg26WHn3wu36jTT-gnIESGQh-4pVsBrx0f0TpscWBm4ufUdR-Mj3yFATl7Y6W8M24&_nc_zt=23&_nc_ht=scontent.fabb1-1.fna&_nc_gid=_e5oCbPoZMb_HZIw2lrIHg&_nc_ss=8&oh=00_Afzx_WqyakE6jO-D3yVTJBxfcU_ZpE0bIXn_cltOQDMYcQ&oe=69BD7D2D" alt="Corporate Events" />
+          <div class="service-overlay"></div>
+        </div>
+        <div class="service-body">
+          <span class="service-num">02</span>
+          <h3>Corporate Events</h3>
+          <p>Awards nights, AGMs, brand launches, product unveilings — Randy Pee brings professionalism, structure, and just the right energy to every corporate function, making your brand shine.</p>
+          <a href="#booking" class="service-cta">Book for Corporate</a>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-img-wrap">
+          <img src="https://scontent.fabb1-1.fna.fbcdn.net/v/t39.30808-6/481448295_28643067348673797_4397775963405710818_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=06a7ca&_nc_eui2=AeFvfXgZrOlnhn85Zf4y_tplnK7pAqJK1zycrukCokrXPE2JYLf684_gu_Q4GED4jiNMb08ZP5281zuaXjBDFGZJ&_nc_ohc=O1l6mAwUv1wQ7kNvwFy6LU7&_nc_oc=Adl0vjly-Tn7kZsENyZphhG3Z9_7l09lBRxil1TJYsV07QtWfWxJvBiLQwHHdHa5vwM&_nc_zt=23&_nc_ht=scontent.fabb1-1.fna&_nc_gid=kkTMjmDeW17-Q6F4XF9Zsg&_nc_ss=8&oh=00_Afyi5IXLNXN8JgMGoKMh8orbBbiZcUrWzfSTxdGXU4Iqlg&oe=69BDAC7A" alt="Gala Nights" />
+          <div class="service-overlay"></div>
+        </div>
+        <div class="service-body">
+          <span class="service-num">03</span>
+          <h3>Gala &amp; High-End Socials</h3>
+          <p>High-end birthdays, gala nights, after-parties and VIP social events. Randy Pee's Black + Glitz aesthetic perfectly complements any luxury social occasion.</p>
+          <a href="#booking" class="service-cta">Book for Gala</a>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-img-wrap">
+          <img src="https://scontent.fabb1-2.fna.fbcdn.net/v/t39.30808-6/481080850_28633864512927414_6255168656601908206_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=06a7ca&_nc_eui2=AeHVaVkS_Bb6S4bPARBk5Uod5uCDJNlddtfm4IMk2V121_66F8BrfVG4eZWCeWwBs7jb7ijfmBUFW8tFd5_1qWze&_nc_ohc=_dIeRN01mmUQ7kNvwHwYsy4&_nc_oc=Adl9CMKM1wLrnvMgajTNAFyhbPd-lXhPTePb70ykNHIm5YrPotUi2uenHCabGeajudY&_nc_zt=23&_nc_ht=scontent.fabb1-2.fna&_nc_gid=DFz0vV0_X13Ubln4Uzj0mw&_nc_ss=8&oh=00_AfwrxxCbPPObkvBb1_F_807qWOMckA2k6tlkAS99Xtsjrw&oe=69BD8193" alt="Destination Events" />
+          <div class="service-overlay"></div>
+        </div>
+        <div class="service-body">
+          <span class="service-num">04</span>
+          <h3>Destination &amp; International Events</h3>
+          <p>Randy Pee travels. He has hosted events across Nigeria — Abuja, Lagos, Owerri, Enugu, Ibadan, Akure — and internationally in the United Kingdom. Your event, any location.</p>
+          <a href="#booking" class="service-cta">Book International</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="portfolio section" id="portfolio">
+  <div class="container">
+    <div class="section-header centered">
+      <p class="section-label">The Experience</p>
+      <h2 class="section-title">Events &amp; <em>Moments</em></h2>
+      <p class="section-desc">A glimpse into the world Randy Pee creates — classy, electric, unforgettable.</p>
+    </div>
+    <div class="portfolio-grid">
+      <div class="port-item large">
+        <img src="https://scontent.fabb1-2.fna.fbcdn.net/v/t39.30808-6/481289174_28614003414913524_7490047606378400093_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=06a7ca&_nc_eui2=AeGh0SAlR6momfVbg3XlRY_Y5sYdoE6Z7H7mxh2gTpnsfnTCLz3-WjDaTmAZfGVjyV8SBO2tFL_L3kYXFwTn3JSg&_nc_ohc=ft04OdXd_gMQ7kNvwElpTc1&_nc_oc=AdmPqaaWeTkKScCqW_f5LOwa8V2JRRH1wPe33dKXhHPAQ71D-WvsBhGsKRipsQSJRZk&_nc_zt=23&_nc_ht=scontent.fabb1-2.fna&_nc_gid=jPkCLxyIjmIBKL7EBTT8MA&_nc_ss=8&oh=00_AfyOkPzSm6aQ8_SYoqPHaTYU5-lrWQI96u258HkLqoLuVw&oe=69BDACC3" alt="Wedding Reception" />
+        <div class="port-info">
+          <span class="port-cat">Wedding</span>
+          <h4>Grand Wedding Reception</h4>
+          <p>Port Harcourt</p>
+        </div>
+      </div>
+      <div class="port-item">
+        <img src="https://scontent.fabb1-3.fna.fbcdn.net/v/t39.30808-6/480606847_28510109028636297_5035401193109503759_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=06a7ca&_nc_eui2=AeFp7cOtcNnekbSOknd5ESue7Lx2MzXauqnsvHYzNdq6qdsFSJo77wIim003phKVvb4UBp21JCbnlIcWPJcnxIS1&_nc_ohc=1r_WSTcIDdsQ7kNvwEXx1Mw&_nc_oc=AdnZYM-jRaz7OpNmUbcxF2yFPePwd-qzjtVCum7eDh2X0Zv1_rzwsJWG2TenyT4qnyw&_nc_zt=23&_nc_ht=scontent.fabb1-3.fna&_nc_gid=bt0KEup53XBzFLT5YoCmlA&_nc_ss=8&oh=00_Afy40c0yHU46-sNHNOh5nZn5ZzDYC0S6SL5c-6FITVcnEQ&oe=69BD90C7" alt="Corporate Awards" />
+        <div class="port-info">
+          <span class="port-cat">Corporate</span>
+          <h4>Awards Night</h4>
+          <p>Lagos</p>
+        </div>
+      </div>
+      <div class="port-item">
+        <img src="https://scontent.fabb1-3.fna.fbcdn.net/v/t39.30808-6/476786211_28426029023710965_2787683933806080620_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=06a7ca&_nc_eui2=AeHttuQjfDd0rEh27cfX4A2laHQB-L-EpKJodAH4v4SkomcDJPGJN7eS7R3ZttcSwUcegBu-mBVTsI1pM7AFlqcT&_nc_ohc=nDDLulvnEEYQ7kNvwF7uYNl&_nc_oc=AdkM9wgBv-LQLo1iPAZISYCy10k0jX8KwRbivSPhPIQRpAEpahhe2MIiHjzU4fgHc24&_nc_zt=23&_nc_ht=scontent.fabb1-3.fna&_nc_gid=Iyv8RQvEngw0hb0MZUv3mQ&_nc_ss=8&oh=00_AfyCLyTx0rkRHbhZ3AfCeMsKXr4UwB_DBOYHc9govLe1tQ&oe=69BD9137" alt="Gala Night" />
+        <div class="port-info">
+          <span class="port-cat">Gala</span>
+          <h4>Black &amp; Glitz Gala</h4>
+          <p>Abuja</p>
+        </div>
+      </div>
+      <div class="port-item">
+        <img src="https://scontent.fabb1-2.fna.fbcdn.net/v/t1.6435-9/191736611_5545045045569354_4880209992179928160_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=06a7ca&_nc_eui2=AeGlLzhNGAOB00LJIhJsOgBX2aWVbD5mhXbZpZVsPmaFdthEJr14-3kigGAvbBxgO157AwOfufKe_nlLJEYMXcub&_nc_ohc=Aejg7GR3FQoQ7kNvwGQa0Bl&_nc_oc=AdkzT9nb1YsGwnfRMhJf9lxz0VTl63GLyvEmb7Om5G5z2eb_ZDNaT1EEvYCtFv7UrpQ&_nc_zt=23&_nc_ht=scontent.fabb1-2.fna&_nc_gid=dUTMOx015VZVuFCY7s6zsg&_nc_ss=8&oh=00_AfxgDN491Od_4r4jEz7DMA-iWSKIv2aYK1fZarD5p9eXDw&oe=69DF3700" alt="Traditional Wedding" />
+        <div class="port-info">
+          <span class="port-cat">Traditional Wedding</span>
+          <h4>Traditional Ceremony</h4>
+          <p>Owerri</p>
+        </div>
+      </div>
+      <div class="port-item">
+        <img src="https://scontent.fabb1-1.fna.fbcdn.net/v/t39.30808-6/467371930_27547281491585727_8041978047468244186_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=06a7ca&_nc_eui2=AeESwU2p13uIn_LKCgfZ5cJJhnBf68Q-mWyGcF_rxD6ZbKhQZVHVc4VBmK0082kKAE9d6BvdAAKw6x7WHyNzIi1K&_nc_ohc=6YJEZXI9RCIQ7kNvwETerIs&_nc_oc=Adl3RFRZmlkouCp9tS9gWLUdNBQxBFwa9S53OgwAXw7WSRdxc4fPJ5B3_MCUDmTl-sY&_nc_zt=23&_nc_ht=scontent.fabb1-1.fna&_nc_gid=FLuQ5A0NaSJeKvFMPc925g&_nc_ss=8&oh=00_AfwGM5Xv7SvPBcTiU7dPWYN21Aw_XgU_8CVKTHDiIbVm8Q&oe=69BD9EEC" alt="Brand Launch" />
+        <div class="port-info">
+          <span class="port-cat">Brand Launch</span>
+          <h4>Product Unveiling</h4>
+          <p>Lagos</p>
+        </div>
+      </div>
+    </div>
+    <div class="section-cta">
+      <a href="#booking" class="btn-gold">Book Randy Pee for Your Event</a>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATIONS -->
+<section class="locations section" id="locations">
+  <div class="container">
+    <div class="section-header centered">
+      <p class="section-label">Service Areas</p>
+      <h2 class="section-title">Nigeria &amp; <em>Beyond</em></h2>
+    </div>
+    <div class="locations-grid">
+      <div class="loc-card active">
+        <span class="loc-dot"></span>
+        <h4>Port Harcourt</h4>
+        <p>Home Base</p>
+      </div>
+      <div class="loc-card">
+        <span class="loc-dot"></span>
+        <h4>Lagos</h4>
+        <p>Nigeria</p>
+      </div>
+      <div class="loc-card">
+        <span class="loc-dot"></span>
+        <h4>Abuja</h4>
+        <p>Nigeria</p>
+      </div>
+      <div class="loc-card">
+        <span class="loc-dot"></span>
+        <h4>Owerri</h4>
+        <p>Nigeria</p>
+      </div>
+      <div class="loc-card">
+        <span class="loc-dot"></span>
+        <h4>Enugu</h4>
+        <p>Nigeria</p>
+      </div>
+      <div class="loc-card">
+        <span class="loc-dot"></span>
+        <h4>Ibadan</h4>
+        <p>Nigeria</p>
+      </div>
+      <div class="loc-card">
+        <span class="loc-dot"></span>
+        <h4>Akure</h4>
+        <p>Nigeria</p>
+      </div>
+      <div class="loc-card international">
+        <span class="loc-dot"></span>
+        <h4>United Kingdom</h4>
+        <p>International</p>
+      </div>
+    </div>
+    <div class="section-cta">
+      <a href="#booking" class="btn-gold">Availability in Your City</a>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews section" id="reviews">
+  <div class="container">
+    <div class="section-header centered">
+      <p class="section-label">Client Reviews</p>
+      <h2 class="section-title">What Clients <em>Say</em></h2>
+      <div class="google-badge">
+        <svg viewBox="0 0 24 24" width="22" height="22"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+        <span>Google Reviews</span>
+        <div class="google-stars">
+          <span class="gstar filled">&#9733;</span><span class="gstar filled">&#9733;</span><span class="gstar filled">&#9733;</span><span class="gstar filled">&#9733;</span><span class="gstar filled">&#9733;</span>
+        </div>
+        <span class="google-rating">5.0</span>
+        <span class="google-count">(48 reviews)</span>
+      </div>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-avatar">C</div>
+          <div class="reviewer-info"><strong>Chioma Okafor</strong><span>2 months ago</span></div>
+          <div class="review-source"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div>
+        </div>
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">Randy Pee was absolutely phenomenal at our wedding. He kept every single guest engaged — from the elders to the young ones. The wedding games he introduced were hilarious and elegant at the same time. Best decision we made for our day!</p>
+      </div>
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-avatar" style="background:#1a472a;">E</div>
+          <div class="reviewer-info"><strong>Emeka Nwosu</strong><span>4 months ago</span></div>
+          <div class="review-source"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div>
+        </div>
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">We hired Randy Pee for our annual company awards night in Abuja and he exceeded every expectation. Professional, punctual, and brilliantly funny when needed. Our executives and staff were equally impressed. Will definitely use him again.</p>
+      </div>
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-avatar" style="background:#7b2d8b;">A</div>
+          <div class="reviewer-info"><strong>Adaeze Ihejirika</strong><span>5 months ago</span></div>
+          <div class="review-source"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div>
+        </div>
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">I flew Randy Pee in from Port Harcourt for my traditional wedding in Owerri and it was the best thing I did. His energy is infectious but never over the top. Classy, charming, and commanding. True King of Classy Events indeed.</p>
+      </div>
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-avatar" style="background:#b5451b;">T</div>
+          <div class="reviewer-info"><strong>Tunde Adesanya</strong><span>7 months ago</span></div>
+          <div class="review-source"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div>
+        </div>
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">We had Randy Pee for our brand launch in Lagos. He read the room perfectly — starting formal and professional, then seamlessly shifting energy as the evening evolved. Our guests were talking about him weeks later. Highly recommended.</p>
+      </div>
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-avatar" style="background:#0d47a1;">N</div>
+          <div class="reviewer-info"><strong>Ngozi Amaechi</strong><span>8 months ago</span></div>
+          <div class="review-source"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div>
+        </div>
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">Simply the best MC in Port Harcourt — and honestly in Nigeria. Randy Pee hosted my 40th birthday gala and made it absolutely magical. He brings charisma, class, and connection that you cannot replicate. Non-negotiable for premium events.</p>
+      </div>
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-avatar" style="background:#2e7d32;">O</div>
+          <div class="reviewer-info"><strong>Oluwafemi Badmus</strong><span>1 year ago</span></div>
+          <div class="review-source"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div>
+        </div>
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">Hired Randy Pee for a destination wedding in the UK. Despite the distance and new environment, he delivered beyond expectations. Guests were stunned — many asked how we found him. The man is truly international class.</p>
+      </div>
+    </div>
+    <div class="section-cta">
+      <a href="#booking" class="btn-gold">Ready for Your Event?</a>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking section" id="booking">
+  <div class="booking-bg">
+    <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1600&q=80" alt="Event" />
+    <div class="booking-overlay"></div>
+  </div>
+  <div class="container">
+    <div class="booking-grid">
+      <div class="booking-info">
+        <p class="section-label light">Reserve Randy Pee</p>
+        <h2 class="section-title light">Book the King of <em>Classy Events</em></h2>
+        <p class="booking-desc">Dates fill up fast. Submit your inquiry and Randy Pee's team will respond within 24 hours to confirm availability and discuss your event vision.</p>
+        <div class="booking-contacts">
+          <a href="tel:+2348038733078" class="bk-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.44 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.64a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>+234 803 873 3078</span>
+          </a>
+          <a href="https://wa.me/2348038733078" target="_blank" rel="noopener" class="bk-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            <span>WhatsApp Randy Pee</span>
+          </a>
+          <a href="https://www.instagram.com/randypeenaija" target="_blank" rel="noopener" class="bk-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            <span>@randypeenaija</span>
+          </a>
+        </div>
+      </div>
+      <div class="booking-form-wrap">
+        <form class="booking-form" id="bookingForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name</label>
+              <input type="text" id="firstName" name="firstName" placeholder="Your first name" required />
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name</label>
+              <input type="text" id="lastName" name="lastName" placeholder="Your last name" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone / WhatsApp</label>
+            <input type="tel" id="phone" name="phone" placeholder="+234 xxx xxx xxxx" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="eventType">Event Type</label>
+              <select id="eventType" name="eventType" required>
+                <option value="" disabled selected>Select event type</option>
+                <option>Traditional Wedding</option>
+                <option>White Wedding</option>
+                <option>Corporate Event</option>
+                <option>Awards Night</option>
+                <option>Gala Night</option>
+                <option>Birthday</option>
+                <option>Brand Launch</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="eventDate">Event Date</label>
+              <input type="date" id="eventDate" name="eventDate" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="eventLocation">Event Location / City</label>
+            <input type="text" id="eventLocation" name="eventLocation" placeholder="City, State, Country" required />
+          </div>
+          <div class="form-group">
+            <label for="guestCount">Expected Guest Count</label>
+            <select id="guestCount" name="guestCount">
+              <option value="" disabled selected>Approximate guest count</option>
+              <option>Below 100</option>
+              <option>100 – 300</option>
+              <option>300 – 500</option>
+              <option>500 – 1000</option>
+              <option>Above 1000</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Additional Details</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell Randy Pee about your event vision, theme, special requirements..."></textarea>
+          </div>
+          <button type="submit" class="btn-gold full-width" id="submitBtn">
+            <span class="btn-text">Submit Booking Request</span>
+            <span class="btn-loading" style="display:none;">Sending...</span>
+          </button>
+          <p class="form-note">Randy Pee's team responds within 24 hours. Urgent? Call/WhatsApp: <a href="tel:+2348038733078">+234 803 873 3078</a></p>
+        </form>
+        <div class="form-success" id="formSuccess" style="display:none;">
+          <div class="success-crown">
+            <svg viewBox="0 0 120 80" fill="none"><path d="M10 70 L10 40 L35 15 L60 45 L85 15 L110 40 L110 70 Z" stroke="#C9A96E" stroke-width="2" fill="none"/><circle cx="10" cy="40" r="4" fill="#C9A96E"/><circle cx="60" cy="45" r="4" fill="#C9A96E"/><circle cx="110" cy="40" r="4" fill="#C9A96E"/><circle cx="35" cy="15" r="3" fill="#C9A96E"/><circle cx="85" cy="15" r="3" fill="#C9A96E"/></svg>
+          </div>
+          <h3>Booking Request Received!</h3>
+          <p>Thank you for reaching out. Randy Pee's team will get back to you within 24 hours. For immediate assistance, WhatsApp <a href="https://wa.me/2348038733078">+234 803 873 3078</a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact section" id="contact">
+  <div class="container">
+    <div class="section-header centered">
+      <p class="section-label">Get in Touch</p>
+      <h2 class="section-title">Contact <em>Randy Pee</em></h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.44 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.64a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <h4>Call / WhatsApp</h4>
+        <a href="tel:+2348038733078">+234 803 873 3078</a>
+        <a href="https://wa.me/2348038733078" target="_blank" class="btn-outline-gold sm">WhatsApp Now</a>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </div>
+        <h4>Instagram</h4>
+        <a href="https://www.instagram.com/randypeenaija" target="_blank" rel="noopener">@randypeenaija</a>
+        <a href="https://www.instagram.com/randypeenaija" target="_blank" rel="noopener" class="btn-outline-gold sm">Follow on IG</a>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.747l7.73-8.835L1.254 2.25H8.08l4.258 5.63 5.906-5.63zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </div>
+        <h4>X (Twitter)</h4>
+        <a href="https://x.com/randypeenaija" target="_blank" rel="noopener">@randypeenaija</a>
+        <a href="https://x.com/randypeenaija" target="_blank" rel="noopener" class="btn-outline-gold sm">Follow on X</a>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </div>
+        <h4>Facebook</h4>
+        <a href="https://www.facebook.com/RandyPeeNaija" target="_blank" rel="noopener">Randy Pee Naija</a>
+        <a href="https://www.facebook.com/RandyPeeNaija" target="_blank" rel="noopener" class="btn-outline-gold sm">Follow on Facebook</a>
+      </div>
+    </div>
+    <div class="section-cta">
+      <a href="#booking" class="btn-gold">Ready to Book? Submit Your Request</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <span class="logo-rp">RP</span>
+        <span class="logo-full">Randy Pee</span>
+      </div>
+      <p class="footer-tagline">King of Classy Events</p>
+      <p class="footer-bio">Nigeria's premier award-winning Master of Ceremonies. Available for weddings, corporate events, galas and international engagements.</p>
+    </div>
+    <div class="footer-links">
+      <h5>Quick Links</h5>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Events</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#booking">Book Now</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h5>Services</h5>
+      <ul>
+        <li><a href="#services">Weddings</a></li>
+        <li><a href="#services">Corporate Events</a></li>
+        <li><a href="#services">Gala Nights</a></li>
+        <li><a href="#services">Destination Events</a></li>
+        <li><a href="#services">Brand Launches</a></li>
+      </ul>
+    </div>
+    <div class="footer-contact">
+      <h5>Contact</h5>
+      <a href="tel:+2348038733078">+234 803 873 3078</a>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/randypeenaija" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="https://x.com/randypeenaija" target="_blank" rel="noopener" aria-label="X Twitter">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.747l7.73-8.835L1.254 2.25H8.08l4.258 5.63 5.906-5.63zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="https://www.facebook.com/RandyPeeNaija" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="https://wa.me/2348038733078" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Randy Pee — King of Classy Events. All rights reserved.</p>
+    <p>Port Harcourt, Nigeria</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
